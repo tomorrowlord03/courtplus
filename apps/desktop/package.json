@@ -24,7 +24,7 @@
     "@courtplus/intake": "0.0.0",
     "better-sqlite3-multiple-ciphers": "13.2.0",
     "canonicalize": "2.1.0",
-    "node-llama-cpp": "3.22.3",
+    "node-llama-cpp": "3.22.4",
     "onnxruntime-node": "1.31.1",
     "onnxruntime-web": "1.31.1",
     "qrcode": "1.5.4",
